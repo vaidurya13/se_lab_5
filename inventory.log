@@ -1,0 +1,4 @@
+2025-10-30 11:37:44,539 - INFO - Added 10 of apple
+2025-10-30 11:37:44,539 - INFO - Added 2 of banana
+2025-10-30 11:37:44,539 - INFO - Removed 3 of apple
+2025-10-30 11:37:44,539 - WARNING - Attempted to remove non-existent item: orange
